@@ -1,0 +1,9 @@
+require:
+  - ./lint_extra.rb
+
+AllCops:
+  NewCops: enable
+  TargetRubyVersion: 3.1
+
+Metrics/MethodLength:
+  Max: 30
