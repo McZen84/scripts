@@ -1,0 +1,13 @@
+{
+  "name": "scripts-helpers",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Node side of the helper collection",
+  "main": "slugcheck.js",
+  "scripts": {
+    "test": "node slugcheck.js --self-test"
+  },
+  "dependencies": {
+    "semver": "^7.6.0"
+  }
+}
